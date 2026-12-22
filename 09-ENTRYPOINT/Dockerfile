@@ -1,8 +1,8 @@
 FROM almalinux:9
 # CMD ["ping", "google.com"]
-ENTRYPOINT ["ping", "google.com"]
-# ENTRYPOINT ["ping"]
-# CMD ["google.com"]
+# ENTRYPOINT ["ping", "google.com"]
+ENTRYPOINT ["ping"]
+CMD ["google.com"]
 
 
 # command1: docker run entrypoint:v1
