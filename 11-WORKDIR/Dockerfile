@@ -6,7 +6,7 @@ RUN mkdir workdir-demo
 RUN mkdir /tmp/docker
 RUN cd /tmp && mkdir devops
 RUN echo "current directory: ${PWD}"
-WORKDIR /tmp/linux
+# WORKDIR /tmp/linux
 # RUN pwd
 # RUN echo "Hello, I am in work dir" > hello.txt
 CMD ["sleep", "1000"]
