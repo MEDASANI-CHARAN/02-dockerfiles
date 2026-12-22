@@ -7,7 +7,7 @@ FROM almalinux:9
 ARG SUBJECT="DevOps-with-AWS" \
     AREA="ITPL" \
     TIME="150HRS" 
-RUN echo "Hi, subject is:${SUBJECT}}, time is:${TIME}, area is:${AREA}}"
+RUN echo "{Hi, subject is:${SUBJECT}, time is:${TIME}, area is:${AREA}}"
 # ENV AREA=${AREA}
 # RUN echo "Hi, course is:${COURSE}}, time is:${TIME}, place is:${PLACE}, area is:${AREA}}"
 CMD ["sleep", "1000"]
