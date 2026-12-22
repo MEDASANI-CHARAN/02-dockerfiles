@@ -1,5 +1,7 @@
 FROM almalinux:9
-RUN cd /tmp
+# RUN cd /tmp
+# when we cd <folder-name> name it will not move inside directory, so that we use WORKDIR 
+WORKDIR /tmp
 RUN mkdir workdir-demo 
 RUN mkdir /tmp/docker
 RUN echo "current directory: ${PWD}"
